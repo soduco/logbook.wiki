@@ -21,3 +21,6 @@ On a là des métadonnées de **provenance**, qui renseignent sur la **source** 
 Si on décompose  : 
 ![](https://i.imgur.com/BVoexVl.png)
 Fig I.b
+
+## Travaux pratiques 1) : The Verniquet 72 map sheets (HD)
+from David Rumsey Map Collection
