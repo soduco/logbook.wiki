@@ -14,8 +14,8 @@ Nomenclature des fichiers:
 * Si il existe plusieurs exemplaires d'un même annuaire, alors les exemplaires supplémentaires sont signalé par "\_ex" puis le numéro de l'exemplaire. On fait en sorte que le premier exemplaire soit celui qui a la qualité la plus grande.
 *Exemple*:  La_Tynna_1811 et La_Tynna_1811_ex2
 * Dans le cas ou un fichier correspond à un extrait d'un annuaire, on rajoute le mot-clef "extrait_" suivi
- + soit d'un texte libre décrivant l'extrait (par exemple dans le cas ou on ne dispose pas du volume entier mais de quelques photos) *Exemple*:  Bottin_1851_Extrait_Pronteau_CorrespondanceNumeros
- + soit d'un intervalle décrivant les numéros de vue de début et de fin (précédé du mot "Vues_").
+ * + soit d'un texte libre décrivant l'extrait (par exemple dans le cas ou on ne dispose pas du volume entier mais de quelques photos) *Exemple*:  Bottin_1851_Extrait_Pronteau_CorrespondanceNumeros
+ * + soit d'un intervalle décrivant les numéros de vue de début et de fin (précédé du mot "Vues_").
 
 # Presentations
 # Sample
