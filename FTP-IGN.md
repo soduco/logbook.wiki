@@ -2,7 +2,7 @@
 ## archives_de_paris
 ## Corpus_Annuaires
 ### Fichiers
-les fichier présents sont des fichiers numériques (ou des extraits de fichiers) correspondant aux annuaires et almanach utiles pour Soduco. En majorité, ce sont des fichiers au format pdf dont les conventions de nommage sont décrites ci-dessous. Chaque annuaire (ou extrait) récupéré sous forme de séries d'images est stocké dans un répertoire particulier (les conventions de nommage sont similaires).
+Les fichiers présents sont des fichiers numériques correspondant aux annuaires et almanach utiles pour Soduco (ou à des extraits d'annuaires). En majorité, ce sont des fichiers au format pdf dont les conventions de nommage sont décrites ci-dessous. Chaque annuaire (ou extrait) récupéré sous forme de séries d'images est stocké dans un répertoire particulier situé dans ce répertoire (les conventions de nommage sont similaires à celle des fichiers).
 
 #### Conventions de nommage des fichiers:
  
