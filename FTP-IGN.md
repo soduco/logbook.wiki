@@ -2,9 +2,10 @@
 ## archives_de_paris
 ## Corpus_Annuaires
 ### Fichiers
-Fichiers numériques correspondant aux annuaires et almanach utiles pour Soduco. En majorité, ce sont des fichiers au format pdf. Chaque annuaire récupéré sous forme de séries d'images est stocké dans un répertoire particulier.
+les fichier présents sont des fichiers numériques (ou des extraits de fichiers) correspondant aux annuaires et almanach utiles pour Soduco. En majorité, ce sont des fichiers au format pdf dont les conventions de nommage sont décrites ci-dessous. Chaque annuaire (ou extrait) récupéré sous forme de séries d'images est stocké dans un répertoire particulier (les conventions de nommage sont similaires).
 
-Nomenclature des fichiers: 
+#### Conventions de nommage des fichiers:
+ 
 (**nom**:texte) + "\_" + (**annee**:YYYY)[+ "\_" + (**volume**:texte)] [+ "\_" + (**morceau**:caractere)] [+ "\_" + (**exemplaire**:"ex") + (**numéro exemplaire**:chiffre)] [+ "\_" + (**extrait**:"extrait") + "\_" + (**description extrait**:texte | (**Vues**:"Vues") + "\_"(**Vue_debut**:pppp) + "\-" + (**Vue_fin**:pppp) ]
 
 * Code de l'annuaire **(nom:texte)\_(annee:YYYY)**. C'est ce code qui est utilisé comme code de référence bibliographique.
@@ -14,8 +15,13 @@ Nomenclature des fichiers:
 * Si il existe plusieurs exemplaires d'un même annuaire, alors les exemplaires supplémentaires sont signalé par "\_ex" puis le numéro de l'exemplaire. On fait en sorte que le premier exemplaire soit celui qui a la qualité la plus grande.
 *Exemple*:  La_Tynna_1811 et La_Tynna_1811_ex2
 * Dans le cas ou un fichier correspond à un extrait d'un annuaire, on rajoute le mot-clef "extrait_" suivi
- * + soit d'un texte libre décrivant l'extrait (par exemple dans le cas ou on ne dispose pas du volume entier mais de quelques photos) *Exemple*:  Bottin_1851_Extrait_Pronteau_CorrespondanceNumeros
- * + soit d'un intervalle décrivant les numéros de vue de début et de fin (précédé du mot "Vues_").
+  * soit d'un texte libre décrivant l'extrait (par exemple dans le cas ou on ne dispose pas du volume entier mais de quelques photos). Ce texte libre peut-être composé des numéros de page. *Exemples*:  Bottin_1851_Extrait_Pronteau_CorrespondanceNumeros
+  * soit d'un intervalle décrivant les numéros de vue de début et de fin précédé du mot "Vues_", quand on dispose de l'annuaire dans son entier.
+
+#### Classement et hiérarchisation
+Chaque annuaire est membre d'une série (série d'annuaire "similaires" sur plusieurs années)
+Chaque série est membre d'une collection (distinction des différents types d'annuaires)
+*(il faut voir l'adéquation de ces termes avec le terme "collection" dans bibtech)*
 
 # Presentations
 # Sample
