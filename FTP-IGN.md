@@ -19,8 +19,9 @@ Les fichiers présents sont des fichiers numériques correspondant aux annuaires
   * soit d'un intervalle décrivant les numéros de vue de début et de fin précédé du mot "Vues_", quand on dispose de l'annuaire dans son entier.
 
 #### Classement et hiérarchisation
-Chaque annuaire est membre d'une série (série d'annuaire "similaires" sur plusieurs années)
-Chaque série est membre d'une collection (distinction des différents types d'annuaires)
+* Chaque annuaire est membre d'une *série* (série d'annuaire "similaires" sur plusieurs années)
+* Chaque série est membre d'une *collection* (distinction des différents types d'annuaires)
+
 *(il faut voir l'adéquation de ces termes avec le terme "collection" dans bibtech)*
 
 # Presentations
