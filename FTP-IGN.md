@@ -7,15 +7,15 @@ Fichiers numériques correspondant aux annuaires et almanach utiles pour Soduco.
 Nomenclature des fichiers: 
 (**nom**:texte) + "\_" + (**annee**:YYYY)[+ "\_" + (**volume**:texte)] [+ "\_" + (**morceau**:caractere)] [+ "\_" + (**exemplaire**:"ex") + (**numéro exemplaire**:chiffre)] [+ "\_" + (**extrait**:"extrait") + "\_" + (**description extrait**:texte | (**Vues**:"Vues") + "\_"(**Vue_debut**:pppp) + "\-" + (**Vue_fin**:pppp) ]
 
-- Code de l'annuaire **(nom:texte)\_(annee:YYYY)**. C'est ce code qui est utilisé comme code de référence bibliographique.
-- Si un annuaire est composé de plusieurs volumes, le nom du volume est ajouté à la suite de l'année
+* Code de l'annuaire **(nom:texte)\_(annee:YYYY)**. C'est ce code qui est utilisé comme code de référence bibliographique.
+* Si un annuaire est composé de plusieurs volumes, le nom du volume est ajouté à la suite de l'année
 *Exemple*:  Wattin_1787_Louvre et Wattin_1787_Temple ; 
-- Si un annuaire est découpé en plusieurs morceaux par les services de numérisation de la BNF, les morceaux sont identifiés par une lettre [a, b, c, d...]. *Exemple*:  Didot_1852a et Didot_1852b
-- Si il existe plusieurs exemplaires d'un même annuaire, alors les exemplaires supplémentaires sont signalé par "\_ex" puis le numéro de l'exemplaire. On fait en sorte que le premier exemplaire soit celui qui a la qualité la plus grande.
+* Si un annuaire est découpé en plusieurs morceaux par les services de numérisation de la BNF, les morceaux sont identifiés par une lettre [a, b, c, d...]. *Exemple*:  Didot_1852a et Didot_1852b
+* Si il existe plusieurs exemplaires d'un même annuaire, alors les exemplaires supplémentaires sont signalé par "\_ex" puis le numéro de l'exemplaire. On fait en sorte que le premier exemplaire soit celui qui a la qualité la plus grande.
 *Exemple*:  La_Tynna_1811 et La_Tynna_1811_ex2
-- Dans le cas ou un fichier correspond à un extrait d'un annuaire, on rajoute le mot-clef "extrait_" suivi
- * + soit d'un texte libre décrivant l'extrait (par exemple dans le cas ou on ne dispose pas du volume entier mais de quelques photos) *Exemple*:  Bottin_1851_Extrait_Pronteau_CorrespondanceNumeros
- * + soit d'un intervalle décrivant les numéros de vue de début et de fin (précédé du mot "Vues_").
+* Dans le cas ou un fichier correspond à un extrait d'un annuaire, on rajoute le mot-clef "extrait_" suivi
+ + soit d'un texte libre décrivant l'extrait (par exemple dans le cas ou on ne dispose pas du volume entier mais de quelques photos) *Exemple*:  Bottin_1851_Extrait_Pronteau_CorrespondanceNumeros
+ + soit d'un intervalle décrivant les numéros de vue de début et de fin (précédé du mot "Vues_").
 
 # Presentations
 # Sample
