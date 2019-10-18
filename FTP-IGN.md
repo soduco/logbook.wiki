@@ -24,11 +24,9 @@ Les fichiers présents sont des fichiers numériques correspondant aux annuaires
 
 *(il faut voir l'adéquation de ces termes avec le terme "collection" dans bibtech)*
 
-Bottin_1827 : https://gallica.bnf.fr/ark:/12148/bpt6k6292888w
-Bottin_1855a : https://gallica.bnf.fr/ark:/12148/bpt6k62671515
-DidotBottin_1914 : https://gallica.bnf.fr/ark:/12148/bpt6k32121165
-Cambon2_1864 : https://gallica.bnf.fr/ark:/12148/bpt6k6274589b
-Cambon2_1868 : https://gallica.bnf.fr/ark:/12148/bpt6k1159835j
+Rappel : Usage de GalliPy
+python3 -u [répertoire où est installé getpdf.py]/getpdf.py [lien_bnf_gallica] [nom_fichier_pdf] --blocksize 100
+Exemple : python3 -u /media/pascal/DATAPART1/SODUCO/gallipy-master/scripts/getpdf.py https://gallica.bnf.fr/ark:/12148/bpt6k6292888w Bottin_1827.pdf --blocksize 100
 
 # Presentations
 # Sample
