@@ -1,3 +1,5 @@
+Sur le wiki [geohistoricaldata](http://wiki.geohistoricaldata.org/Verniquet_1784-1791,_1795)
+
 # Schéma Soduco
 Dépôt du vecteur verniquet_voirie
 
